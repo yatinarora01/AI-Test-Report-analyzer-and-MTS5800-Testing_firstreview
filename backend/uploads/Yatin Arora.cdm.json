@@ -1,0 +1,513 @@
+{
+    "cdmVersion": "2.2",
+    "workflow": {
+        "workOrderId": "--",
+        "date": "2026-01-27T07:54:20.270176",
+        "techInfo": {
+            "techId": "--"
+        },
+        "customerInfo": {
+            "company": "Yatin"
+        },
+        "type": "viaviJob"
+    },
+    "assetInfo": {
+        "assetType": "MTS5800V2",
+        "uniqueId": "WMME0063040093",
+        "swVersion": "33.2.0",
+        "hwVersion": "WMME0063040093"
+    },
+    "tests": [
+        {
+            "type": "Ethernet",
+            "label": "",
+            "schemaVersion": "1.0",
+            "configuration": {
+                "interface": {
+                    "clockSource": "Internal",
+                    "internalFrequencyOffsetPpm": "-10",
+                    "opticalConnector": "SFP",
+                    "flowControl": "On",
+                    "pauseLengthQuanta": "1000",
+                    "pauseLengthTimeMs": "0.0512",
+                    "enableSynchronousEthernet": "Off",
+                    "autoStartTrafficWhenLaserTurnedOn": "No",
+                    "unitIdentifier": "VIAVI-WMME0063040093-01",
+                    "makeThisUnitDiscoverable": "OFF",
+                    "sourceIp": "192.168.1.11",
+                    "defaultGateway": "192.168.1.10",
+                    "subnetMask": "255.255.255.0",
+                    "enableCdmaOrGpsReceiver": "Disabled",
+                    "cdmaReceiverChannelSet": "North America",
+                    "testProtection": "No"
+                },
+                "connectorSfp": {
+                    "vendor": "FINISAR CORP.",
+                    "vendorPn": "FTLF1432P3BCV",
+                    "vendorSn": "P52A9GF",
+                    "vendorRev": "A",
+                    "moduleId": "SFP28",
+                    "wavelengthNm": "1310.00",
+                    "nominalBitRateMbitsSec": "----",
+                    "minimumBitRateMbitsSec": "----",
+                    "maximumBitRateMbitsSec": "28000",
+                    "powerLevelType": "Average Power",
+                    "maxRxLevelDbm": "2.0000",
+                    "minRxLevelDbm": "-20.0000",
+                    "maxTxLevelDbm": "3.0001",
+                    "minTxLevelDbm": "-10.0000",
+                    "diagnosticMonitoring": "1",
+                    "diagnosticByte": "104",
+                    "transceiver": "FC Link Length Long; FC Tx Tech LC; FC Trans Media SM; FC 800 MBytes/Sec; FC 1600 MBytes/Sec; FC 3200 MBytes/Sec"
+                },
+                "sfpExpert": {
+                    "rxIgnoreLos": "Off",
+                    "rateSelect": "Auto"
+                },
+                "ethernet": {
+                    "encapsulation": "None",
+                    "testMode": "Traffic",
+                    "frameType": "DIX",
+                    "frameSizeBytes": "Jumbo",
+                    "jumboFrameSizeBytes": "10000",
+                    "destinationType": "Unicast",
+                    "loopType": "Broadcast",
+                    "destinationMac": "00-80-16-00-00-00",
+                    "sourceMacType": "Factory Default",
+                    "defaultMac": "00-80-16-92-32-FC",
+                    "autoIncrementMac": "No",
+                    "numMacsInSequence": "2",
+                    "ethertype": "0x0800",
+                    "txPayload": "Acterna",
+                    "acternaPayload": "Fill Pattern",
+                    "acternaPayloadVer": "Version 3",
+                    "acternaFillPattern": "0xAA"
+                },
+                "oamLOamLocalConfig": {
+                    "linkOamState": "Off"
+                },
+                "oamSOamCcm": {
+                    "continuityChecking": "Off"
+                },
+                "oamSOamAis": {
+                    "aisState": "Off"
+                },
+                "oamSOamLbmLbr": {
+                    "lbmLbrPing": "Off"
+                },
+                "oamSOamLtmLtr": {
+                    "ltmLtrTrace": "Off"
+                },
+                "traffic": {
+                    "loadType": "Burst",
+                    "layer": "L2",
+                    "loadUnit": "Bytes and Information Rate (IR)",
+                    "bitRate": "Mbps",
+                    "irMbps": "8982",
+                    "actualIrMbps": "8982",
+                    "burstKbytes": "1250",
+                    "actualKbytes": "1250",
+                    "burstType": "Fixed",
+                    "noOfBursts": "2"
+                },
+                "capture": {
+                    "captureBufferSizeMb": "16",
+                    "captureFrameSlicing": "None",
+                    "whenCaptureBufferIsFilled": "Stop Capture",
+                    "includeFramesFromTrafficTab": "No",
+                    "useFiltersAs": "Filter"
+                },
+                "filtersEthernet": {
+                    "encapsulation": "Don't Care",
+                    "destinationType": "Don't Care",
+                    "sourceMacType": "Don't Care"
+                },
+                "filtersBytePattern": {
+                    "useBytePatternAs": "Don't Care"
+                },
+                "filtersPayload": {
+                    "payloadAnalysis": "On",
+                    "rxBertPattern": "2^23 - 1"
+                },
+                "filtersTpid": {
+                    "userAllowableSvlanTpidHex": "0x8100"
+                },
+                "serviceDisruption": {
+                    "enableServiceDisruption": "OFF",
+                    "separationTimeMs": "300",
+                    "thresholdTimeMs": "50",
+                    "txAndRx": "Couple",
+                    "signalLoss": "ON",
+                    "eventTriggerSyncLoss": "ON",
+                    "eventTriggerLocalFault": "ON",
+                    "eventTriggerRemoteFault": "ON",
+                    "eventTriggerErroredBlocksPcs": "ON",
+                    "eventTriggerCodeViolation": "ON",
+                    "eventTriggerInterframeGap": "OFF",
+                    "interframeGapTriggerType": "All Frames",
+                    "interframeGapMinimumThresholdMs": "0.05",
+                    "eventTriggerFcs": "ON"
+                },
+                "timedTest": {
+                    "testType": "Not Timed"
+                },
+                "toolbarPeakIfg": {
+                    "txAndRx": "Couple"
+                },
+                "toolbarErrors": {
+                    "errorType": "Code",
+                    "insertionStyle": "Burst",
+                    "quantity": "1"
+                }
+            },
+            "results": {
+                "data": {
+                    "title": "Port 1: 10GigE LAN Layer 2 Traffic Term Test Report",
+                    "summaryStatus": {
+                        "acternaTestPacketDetect": "OFF",
+                        "localFaultSec": "8",
+                        "remoteFaultSec": "1",
+                        "codeViolations": "1",
+                        "erroredBlocksPcs": "1"
+                    },
+                    "summarySlaKpi": {
+                        "throughputCurrentRxL1Mbps": "0.0",
+                        "throughputCurrentTxL1Mbps": "0.0",
+                        "throughputCurrentRxL2Mbps": "0.0",
+                        "throughputCurrentTxL2Mbps": "0.0",
+                        "frameLossFlrLostFrames": "0",
+                        "frameLossFlrFrameLossRatio": "0.0",
+                        "roundTripDelayFdAverageUs": "0.500",
+                        "roundTripDelayFdAverageUsOp": "<",
+                        "roundTripDelayFdCurrentUs": "0.500",
+                        "roundTripDelayFdCurrentUsOp": "<",
+                        "roundTripDelayFdMaximumUs": "0.500",
+                        "roundTripDelayFdMaximumUsOp": "<",
+                        "packetJitterFdvAverageUs": "0.000",
+                        "packetJitterFdvMaxAverageUs": "0.030",
+                        "packetJitterFdvPeakUs": "0.390",
+                        "packetJitterFdvInstantaneousUs": "0.020",
+                        "oneWayDelayFdAverageUs": "Unavailable",
+                        "oneWayDelayFdCurrentUs": "Unavailable",
+                        "oneWayDelayFdMaximumUs": "Unavailable"
+                    },
+                    "interfaceSignal": {
+                        "signalLosses": "0",
+                        "signalLossSec": "0",
+                        "syncLossSec": "0",
+                        "linkLossSec": "0",
+                        "opticalRxOverload": "OFF",
+                        "opticalRxLevelDbm": "-1.2",
+                        "opticalTxLevelDbm": "-0.7",
+                        "laserBiasCurrentMA": "30.942",
+                        "freqMeasurementReference": "Internal",
+                        "rxFrequencyHz": "10312396883",
+                        "rxFreqDeviationPpm": "-10.0",
+                        "rxFreqMaxDeviationPpm": "-10.0",
+                        "txClockSource": "Internal",
+                        "txFrequencyHz": "10312396883",
+                        "txFreqDeviationPpm": "-10.0",
+                        "txFreqMaxDeviationPpm": "-10.0",
+                        "localFaultSec": "8",
+                        "remoteFaultSec": "1"
+                    },
+                    "ethernetL2LinkStats": {
+                        "totalUtilAveragePct": "0.023",
+                        "totalUtilCurrentPct": "0.000",
+                        "totalUtilMinimumPct": "0.000",
+                        "totalUtilPeakPct": "0.200",
+                        "currentUtilUnicastPct": "0.000",
+                        "currentUtilMulticastPct": "0.000",
+                        "currentUtilBroadcastPct": "0.000",
+                        "rxPauseLengthCurrentMs": "Unavailable",
+                        "rxPauseLengthMinimumMs": "Unavailable",
+                        "rxPauseLengthMaximumMs": "Unavailable",
+                        "frameRateAverageFps": "25.01",
+                        "frameRateCurrentFps": "0",
+                        "frameRateMinimumFps": "0",
+                        "frameRatePeakFps": "250",
+                        "frameSizeAverageBytes": "9995",
+                        "frameSizeMinimumBytes": "64",
+                        "frameSizeMaximumBytes": "10000",
+                        "rxCurL1Mbps": "0.0",
+                        "rxCurL2Mbps": "0.0",
+                        "txCurL1Mbps": "0.0",
+                        "txCurL2Mbps": "0.0",
+                        "rxL1AverageMbps": "2.3",
+                        "rxL1MinimumMbps": "0.0",
+                        "rxL1MaximumMbps": "20.0",
+                        "rxL2AverageMbps": "2.3",
+                        "rxL2MinimumMbps": "0.0",
+                        "rxL2MaximumMbps": "20.0",
+                        "atpTotalUtilCurPct": "0.000",
+                        "atpFrameRateCurFps": "0",
+                        "atpRxCurL1Mbps": "0.0",
+                        "atpRxCurL2Mbps": "0.0",
+                        "roundTripDelayAverageUs": "0.500",
+                        "roundTripDelayAverageUsOp": "<",
+                        "roundTripDelayCurrentUs": "0.500",
+                        "roundTripDelayCurrentUsOp": "<",
+                        "roundTripDelayMinimumUs": "0.500",
+                        "roundTripDelayMinimumUsOp": "<",
+                        "roundTripDelayMaximumUs": "0.500",
+                        "roundTripDelayMaximumUsOp": "<",
+                        "oneWayDelayAverageUs": "Unavailable",
+                        "oneWayDelayCurrentUs": "Unavailable",
+                        "oneWayDelayMinimumUs": "Unavailable",
+                        "oneWayDelayMaximumUs": "Unavailable",
+                        "oneWayDelayValidPct": "Unavailable",
+                        "owdAtpFrameCount": "Unavailable",
+                        "packetJitterAverageUs": "0.000",
+                        "packetJitterMaxAverageUs": "0.030",
+                        "packetJitterPeakUs": "0.390",
+                        "packetJitterInstantaneousUs": "0.020",
+                        "vlanId": "Unavailable",
+                        "vlanUserPriority": "Unavailable",
+                        "svlanId": "Unavailable",
+                        "svlanUserPri": "Unavailable",
+                        "svlanFrameDei": "Unavailable",
+                        "svlan1IdPriDei": "Unavailable",
+                        "precedingSvlansSvlan2Id": "Unavailable",
+                        "precedingSvlansSvlan2UserPriority": "Unavailable",
+                        "precedingSvlansSvlan2FrameDei": "Unavailable",
+                        "precedingSvlansSvlan2IdPriDei": "Unavailable",
+                        "precedingSvlansSvlan3Id": "Unavailable",
+                        "precedingSvlansSvlan3UserPriority": "Unavailable",
+                        "precedingSvlansSvlan3FrameDei": "Unavailable",
+                        "precedingSvlansSvlan3IdPriDei": "Unavailable",
+                        "precedingSvlansSvlan4Id": "Unavailable",
+                        "precedingSvlansSvlan4UserPriority": "Unavailable",
+                        "precedingSvlansSvlan4FrameDei": "Unavailable",
+                        "precedingSvlansSvlan4IdPriDei": "Unavailable",
+                        "precedingSvlansSvlan5Id": "Unavailable",
+                        "precedingSvlansSvlan5UserPriority": "Unavailable",
+                        "precedingSvlansSvlan5FrameDei": "Unavailable",
+                        "precedingSvlansSvlan5IdPriDei": "Unavailable",
+                        "precedingSvlansSvlan6Id": "Unavailable",
+                        "precedingSvlansSvlan6UserPriority": "Unavailable",
+                        "precedingSvlansSvlan6FrameDei": "Unavailable",
+                        "precedingSvlansSvlan6IdPriDei": "Unavailable",
+                        "precedingSvlansSvlan7Id": "Unavailable",
+                        "precedingSvlansSvlan7UserPriority": "Unavailable",
+                        "precedingSvlansSvlan7FrameDei": "Unavailable",
+                        "precedingSvlansSvlan7IdPriDei": "Unavailable",
+                        "peakInterframeGapUs": "25451658.04"
+                    },
+                    "ethernetL2LinkCounts": {
+                        "receivedFrames": "2001",
+                        "transmittedFrames": "2001",
+                        "rxActernaFrames": "2000",
+                        "txActernaFrames": "2000",
+                        "pauseFrames": "0",
+                        "rxVlanFrames": "0",
+                        "rxQInQFrames": "0",
+                        "rxStackedVlanFrames": "0",
+                        "unicastFrames": "2001",
+                        "multicastFrames": "0",
+                        "broadcastFrames": "0",
+                        "rxFrameBytes": "20000064",
+                        "txFrameBytes": "20000064",
+                        "spanTreeFrames": "0",
+                        "64ByteFrames": "1",
+                        "65127ByteFrames": "0",
+                        "128255ByteFrames": "0",
+                        "256511ByteFrames": "0",
+                        "5121023ByteFrames": "0",
+                        "1024JumboFrames": "0",
+                        "jumboFrames": "2000"
+                    },
+                    "ethernetL2FilterStats": {
+                        "totalUtilAveragePct": "0.023",
+                        "totalUtilCurrentPct": "0.000",
+                        "totalUtilMinimumPct": "0.000",
+                        "totalUtilPeakPct": "0.200",
+                        "frameRateAverageFps": "25.01",
+                        "frameRateCurrentFps": "0",
+                        "frameRateMinimumFps": "0",
+                        "frameRatePeakFps": "250",
+                        "frameSizeAverageBytes": "9995",
+                        "frameSizeMinimumBytes": "64",
+                        "frameSizeMaximumBytes": "10000",
+                        "rxCurL1Mbps": "0.0",
+                        "rxCurL2Mbps": "0.0",
+                        "roundTripDelayAverageUs": "0.500",
+                        "roundTripDelayAverageUsOp": "<",
+                        "roundTripDelayCurrentUs": "0.500",
+                        "roundTripDelayCurrentUsOp": "<",
+                        "roundTripDelayMinimumUs": "0.500",
+                        "roundTripDelayMinimumUsOp": "<",
+                        "roundTripDelayMaximumUs": "0.500",
+                        "roundTripDelayMaximumUsOp": "<",
+                        "oneWayDelayAverageUs": "Unavailable",
+                        "oneWayDelayCurrentUs": "Unavailable",
+                        "oneWayDelayMinimumUs": "Unavailable",
+                        "oneWayDelayMaximumUs": "Unavailable",
+                        "owdAtpFrameCount": "Unavailable",
+                        "packetJitterAverageUs": "0.000",
+                        "packetJitterMaxAverageUs": "0.030",
+                        "packetJitterPeakUs": "0.390",
+                        "packetJitterInstantaneousUs": "0.020",
+                        "vlanId": "Unavailable",
+                        "vlanUserPriority": "Unavailable",
+                        "svlan1Id": "Unavailable",
+                        "svlan1UserPriority": "Unavailable",
+                        "svlan1FrameDei": "Unavailable",
+                        "svlan1IdPriDei": "Unavailable",
+                        "svlan2Id": "Unavailable",
+                        "svlan2UserPriority": "Unavailable",
+                        "svlan2FrameDei": "Unavailable",
+                        "svlan2IdPriDei": "Unavailable",
+                        "svlan3Id": "Unavailable",
+                        "svlan3UserPriority": "Unavailable",
+                        "svlan3FrameDei": "Unavailable",
+                        "svlan3IdPriDei": "Unavailable",
+                        "svlan4Id": "Unavailable",
+                        "svlan4UserPriority": "Unavailable",
+                        "svlan4FrameDei": "Unavailable",
+                        "svlan4IdPriDei": "Unavailable",
+                        "svlan5Id": "Unavailable",
+                        "svlan5UserPriority": "Unavailable",
+                        "svlan5FrameDei": "Unavailable",
+                        "svlan5IdPriDei": "Unavailable",
+                        "svlan6Id": "Unavailable",
+                        "svlan6UserPriority": "Unavailable",
+                        "svlan6FrameDei": "Unavailable",
+                        "svlan6IdPriDei": "Unavailable",
+                        "svlan7Id": "Unavailable",
+                        "svlan7UserPriority": "Unavailable",
+                        "svlan7FrameDei": "Unavailable",
+                        "svlan7IdPriDei": "Unavailable"
+                    },
+                    "ethernetL2FilterCounts": {
+                        "validRxFrames": "2001",
+                        "rxActernaFrames": "2000",
+                        "rxVlanFrames": "0",
+                        "rxQInQFrames": "0",
+                        "rxStackedVlanFrames": "0",
+                        "unicastFrames": "2001",
+                        "multicastFrames": "0",
+                        "broadcastFrames": "0",
+                        "spanTreeFrames": "0",
+                        "rxFrameBytes": "20000064",
+                        "64ByteFrames": "1",
+                        "65127ByteFrames": "0",
+                        "128255ByteFrames": "0",
+                        "256511ByteFrames": "0",
+                        "5121023ByteFrames": "0",
+                        "1024JumboFrames": "0",
+                        "jumboFrames": "2000"
+                    },
+                    "ethernetBertStats": {
+                        "bitErrorRateCps": "Unavailable",
+                        "bitErrors": "Unavailable",
+                        "bitErroredSec": "Unavailable",
+                        "bitErrorFreeSec": "Unavailable",
+                        "bitErrorFreeSecondsPct": "Unavailable"
+                    },
+                    "ethernetOamServiceOam": {
+                        "results": "Unavailable"
+                    },
+                    "ethernetOamLOamModes": {
+                        "results": "Unavailable"
+                    },
+                    "ethernetOamLOamCounts": {
+                        "results": "Unavailable"
+                    },
+                    "ethernetOamLOamStates": {
+                        "results": "Unavailable"
+                    },
+                    "ethernetOamLOamErrorHistory": {
+                        "results": "Unavailable"
+                    },
+                    "ethernetErrorStats": {
+                        "codeViolations": "1",
+                        "codeViolationRate": "8.10E-11",
+                        "codeViolationSec": "1",
+                        "undersizedFrames": "0",
+                        "runts": "0",
+                        "jabbers": "0",
+                        "fcsErroredFrames": "0",
+                        "erroredFrames": "0",
+                        "erroredBlocksPcs": "1",
+                        "blockSyncLossesPcs": "0",
+                        "acternaPayloadErrors": "0",
+                        "packetErrorRateCps": "0.00E+00",
+                        "lostFrames": "0",
+                        "frameLossRatio": "0.0",
+                        "oosFrames": "0",
+                        "erroredSecond": "1",
+                        "severelyErroredSecond": "0",
+                        "unavailableSecond": "0",
+                        "erroredSecondRatio": "1.2658E-02",
+                        "severelyErroredSecondRatio": "0.0000E+00"
+                    },
+                    "ethernetCapture": {
+                        "packetsProcessed": "500",
+                        "captureProgressPct": "29"
+                    },
+                    "ethernetSyncStatusMessages": {
+                        "results": "Unavailable"
+                    },
+                    "summaryTime": {
+                        "testElapsedTimeSec": "79",
+                        "currentDateTime": "2026-01-27T07:54:12"
+                    },
+                    "leds": {
+                        "signalPresent": "ON",
+                        "syncAcquired": "ON",
+                        "linkActive": "ON",
+                        "frameDetect": "OFF + HISTORY",
+                        "atpDetect": "OFF + HISTORY",
+                        "patternSync": "OFF",
+                        "vlanFrameDetect": "OFF",
+                        "svlanFrameDetect": "OFF",
+                        "stackedVlanDetect": "OFF",
+                        "localFaultDetect": "OFF + HISTORY",
+                        "remoteFaultDetect": "OFF + HISTORY"
+                    },
+                    "eventLog": [
+                        {
+                            "num": "1",
+                            "event": "START",
+                            "startDateTime": "2026-01-27T07:52:02",
+                            "stopDateTime": null,
+                            "value": "--"
+                        },
+                        {
+                            "num": "2",
+                            "event": "Code Violations",
+                            "startDateTime": "2026-01-27T07:52:06.700000",
+                            "stopDateTime": "2026-01-27T07:52:06.700000",
+                            "value": "1"
+                        },
+                        {
+                            "num": "3",
+                            "event": "EB (PCS)",
+                            "startDateTime": "2026-01-27T07:52:06.700000",
+                            "stopDateTime": "2026-01-27T07:52:06.700000",
+                            "value": "1"
+                        },
+                        {
+                            "num": "4",
+                            "event": "Local Fault",
+                            "startDateTime": "2026-01-27T07:52:33.600000",
+                            "stopDateTime": "2026-01-27T07:52:40.100000",
+                            "value": "00:00:06.5"
+                        },
+                        {
+                            "num": "5",
+                            "event": "Remote Fault",
+                            "startDateTime": "2026-01-27T07:52:40",
+                            "stopDateTime": "2026-01-27T07:52:40",
+                            "value": "00:00:00.0"
+                        }
+                    ]
+                },
+                "comment": "--",
+                "status": "none",
+                "testTime": "2026-01-27t07:54:12"
+            }
+        }
+    ],
+    "checkSum": "7dc16e721ffa74e0d8c82765f1d3ec06"
+}
